@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "38-reynolds-number"
+type: software
+version: 0.1.0
+date-released: 2026-12-25
+license: MIT
+message: "Experimental software. Review attribution and authorship before formal citation."
+abstract: "Compute Reynolds number and classify laminar/transitional/turbulent using stated pipe heuristics."
