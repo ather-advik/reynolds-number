@@ -2,7 +2,7 @@
 
 Compute Reynolds number and classify laminar/transitional/turbulent using stated pipe heuristics.
 
-Category: Physics. Experimental educational software; AI assistance was used.
+Category: Physics. 
 
 ## Run
 
